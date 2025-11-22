@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Task</title>
+    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-firestore.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-database.js"></script>
+    <script src="script.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Date-Wise To-Do List</h1>
+    <div>
+    <input id="taskInput" placeholder="Enter a task">
+    <input type="date" id="dateInput">
+    <button onclick="addTask()">Add Task</button>
+    </div>
+    <ul id="taskList"></ul>
+</body>
+</html>

@@ -1,0 +1,83 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background: radial-gradient(circle, rgba(21, 255, 0, 1) 0%, rgba(0, 0, 0, 1) 100%);
+}
+ 
+h1 {
+    color: #51ff00;
+    text-align: center;
+    animation: change_font 1s ease-in-out infinite;
+}
+ 
+input {
+    margin: 10px 0;
+    padding: 10px;
+    width: 200px;
+    background-color: #1d1d1d;
+    border: 1px solid #15FF00;
+    color:  #15FF00;
+}
+input::placeholder{
+  color: #15FF00;
+}
+input[type="date"]{
+  color: #15FF00;
+}
+
+
+ 
+button {
+    padding: 10px 20px;
+    background-color: #1d1d1d;
+    border: 1px solid #15FF00;
+    color: #15FF00;
+    border: none;
+    cursor: pointer;
+    
+}
+ 
+/* button:hover {
+    background-color: #45a049;
+} */
+ 
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+ 
+li {
+    padding: 10px;
+    margin: 5px 0;
+    background-color: #1d1d1d;
+    border: 1px solid #15FF00;
+    color: #15FF00;
+}
+ 
+li.completed {
+    text-decoration: line-through;
+    color: #f11515;
+    border: 1px solid #f11515;
+}
+div{
+    text-align: center;
+}
+li{
+    text-align: center;
+}
+
+
+
+
+
+@keyframes change_font {
+  0% {
+    color: #15FF00;
+  }
+  50% {
+    color: #000000;
+  }
+  100% {
+    color: #15FF00;
+  }
+}
